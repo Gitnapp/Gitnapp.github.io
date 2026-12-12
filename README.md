@@ -32,6 +32,7 @@ Eric Yu 的个人站点，部署在 GitHub Pages：<https://gitnapp.github.io>
 export GITHUB_TOKEN=$(gh auth token)
 pnpm install
 pnpm dev        # http://localhost:3000
+pnpm typecheck  # 生成 Next.js 类型并执行 TypeScript 检查
 pnpm build      # 静态产物输出到 out/
 ```
 
