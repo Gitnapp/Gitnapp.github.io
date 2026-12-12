@@ -8,7 +8,7 @@ export const GITHUB_URL = "https://github.com/Gitnapp";
 export type NavLink = { label: string; href: string; external?: boolean };
 
 export const NAV_LINKS: NavLink[] = [
-  { label: "Work", href: "/projects" },
+  { label: "Projects", href: "/projects" },
   { label: "Writing", href: "/archive" },
   { label: "About", href: "/about" },
   { label: "GitHub", href: GITHUB_URL, external: true },

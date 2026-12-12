@@ -15,13 +15,13 @@ export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: { default: SITE_TITLE, template: `%s  -  ${SITE_TITLE}` },
   description: SITE_DESCRIPTION,
-  icons: { icon: "/favicon.svg" },
+  icons: { icon: "/home/eric.png" },
   openGraph: {
     type: "website",
     siteName: SITE_TITLE,
     title: SITE_TITLE,
     description: SITE_DESCRIPTION,
-    images: ["/preview.png"],
+    images: [{ url: "/preview.png", width: 1200, height: 630, alt: `${SITE_TITLE} — Mac apps and developer tools` }],
   },
   alternates: {
     types: { "application/rss+xml": `${SITE_URL}/rss.xml` },
@@ -49,7 +49,7 @@ export default function RootLayout({ children }: { readonly children: React.Reac
 
   return (
     <html lang={SITE_LANG} dir="ltr">
-      <body className={`${geistSans.variable} ${geistMono.variable} text-foreground antialiased`}>
+      <body id="top" className={`${geistSans.variable} ${geistMono.variable} text-foreground antialiased`}>
         {children}
         <ModelContextTools posts={posts} projects={projects} />
       </body>
