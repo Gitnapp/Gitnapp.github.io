@@ -11,6 +11,17 @@
   --motion-base: 200ms;
   --motion-slow: 300ms;
   --motion-ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --display-font: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, var(--font-sans);
+  --page-inset: clamp(1.25rem, 3.33vw, 3.75rem);
+}
+
+/* The shared tokens provide color-scheme and the fallback palette. */
+@supports (color: light-dark(white, black)) {
+  :root:not([data-theme]) {
+    --background: light-dark(#fbfdfb, #111216);
+    --foreground: light-dark(#11131c, #f6f7f9);
+    --muted-foreground: light-dark(#646874, #afb3bf);
+  }
 }
 
 /*

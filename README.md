@@ -14,10 +14,14 @@ Eric Yu 的个人站点，部署在 GitHub Pages：<https://gitnapp.github.io>
 
 | 路径 | 内容 |
 |---|---|
-| `app/` | 路由。`app/page.tsx` 是无导航的首页；`app/(site)/` 下的页面共用页头页脚 |
+| `app/` | 首页由 `page.tsx` 和 `page.module.css` 实现，与 `(site)/` 下的页面共用页头和页脚 |
 | `components/` | 站点自有组件（页头、页脚、文章列表、项目卡片） |
+| `public/home/` | 首页图标和 OmniView 实际预览图。分享封面位于 `public/preview.png` |
 | `content/posts/` | 文章 Markdown，frontmatter 含 `title` `pubDate` `description` `author` `tags` |
 | `lib/` | 站点常量、文章读取与 Markdown 管线、项目数据 |
+
+首页精选项目沿用 `lib/projects.ts` 的链接和封面，在 `app/page.tsx` 选择展示顺序、图标和短句。
+首屏图标可用键盘操作，选择作品会定位到对应介绍。调整时请核对小屏触控、深色模式和减少动态效果偏好。
 
 ## 本地开发
 
@@ -28,6 +32,7 @@ Eric Yu 的个人站点，部署在 GitHub Pages：<https://gitnapp.github.io>
 export GITHUB_TOKEN=$(gh auth token)
 pnpm install
 pnpm dev        # http://localhost:3000
+pnpm typecheck  # 生成 Next.js 类型并执行 TypeScript 检查
 pnpm build      # 静态产物输出到 out/
 ```
 

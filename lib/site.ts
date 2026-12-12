@@ -1,5 +1,5 @@
 export const SITE_TITLE = "Eric Yu";
-export const SITE_DESCRIPTION = "I make tools that ask for less attention.";
+export const SITE_DESCRIPTION = "I build things that ask for less attention.";
 export const SITE_URL = "https://gitnapp.github.io";
 export const SITE_LANG = "en";
 export const SITE_AUTHOR = "Eric Yu";
@@ -8,7 +8,7 @@ export const GITHUB_URL = "https://github.com/Gitnapp";
 export type NavLink = { label: string; href: string; external?: boolean };
 
 export const NAV_LINKS: NavLink[] = [
-  { label: "Work", href: "/projects" },
+  { label: "Projects", href: "/projects" },
   { label: "Writing", href: "/archive" },
   { label: "About", href: "/about" },
   { label: "GitHub", href: GITHUB_URL, external: true },
